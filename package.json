@@ -1,6 +1,6 @@
 {
   "name": "@ottili/foundation-dashboard",
-  "version": "3.0.0-alpha.1",
+  "version": "3.0.0-alpha.2",
   "description": "Ottili Foundation dashboard — grid engine (drag/resize/keyboard move/collision/compact), scope resolution + ETag save, and the widget data-provider registry (SoT §22). Ported from Foundation v1 (packages/foundation/dashboard) as a real v1-to-v2 gap closure (workstream E)",
   "license": "Apache-2.0",
   "type": "module",
@@ -35,9 +35,9 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@ottili/foundation-contracts": "3.0.0-alpha.1",
-    "@ottili/foundation-core": "3.0.0-alpha.1",
-    "@ottili/foundation-ui": "3.0.0-alpha.1"
+    "@ottili/foundation-contracts": "3.0.0-alpha.2",
+    "@ottili/foundation-core": "3.0.0-alpha.2",
+    "@ottili/foundation-ui": "3.0.0-alpha.2"
   },
   "peerDependencies": {
     "react": "^18.3.0 || ^19.0.0",
