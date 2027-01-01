@@ -1,0 +1,15 @@
+{
+  "$comment": "Die Message-Keys der Datensatzseiten, die der gemeinsame Katalog (@ottili/foundation-design/messages) noch nicht führt. Dieser Katalog ist ein Antrag an den Eigentümer des gemeinsamen Katalogs, keine zweite Quelle der Wahrheit: die Laufzeit liest den gemeinsamen Katalog. Das Paar de/en ist zugleich der Nachweis des Guards tests/records/i18n-keys.test.mjs — jeder Key dieser Seite hat einen deutschen und einen englischen Text.",
+  "record.approval.action.request_changes": "Änderungen anfordern",
+  "record.approval.busy": "Die Entscheidung wird gespeichert.",
+  "record.approval.none_pending": "Es liegt keine offene Freigabe vor.",
+  "record.approval.others_pending": "Weitere Freigaben stehen noch aus.",
+  "record.approval.pending": "{decided} von {total} Freigaben entschieden · {pending} offen",
+  "record.approval.verdict.requested_changes": "Änderungen angefordert",
+  "record.state.archived": "Archiviert",
+  "record.state.requested_changes": "Änderungen angefordert",
+  "record.state.submitted": "Eingereicht",
+  "record.print.footer.generated": "Erzeugt am {date}",
+  "record.viewer.action.open": "Öffnen",
+  "record.viewer.action.print": "Drucken"
+}

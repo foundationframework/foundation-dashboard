@@ -1,0 +1,15 @@
+{
+  "$comment": "The message keys of the record pages that the shared catalogue (@ottili/foundation-design/messages) does not carry yet. This catalogue is a request to the owner of the shared catalogue, not a second source of truth: the runtime reads the shared catalogue. The de/en pair is at the same time the proof of the guard tests/records/i18n-keys.test.mjs — every key of this page has a German and an English text.",
+  "record.approval.action.request_changes": "Request changes",
+  "record.approval.busy": "The decision is being saved.",
+  "record.approval.none_pending": "No approval is pending.",
+  "record.approval.others_pending": "Other approvals are still pending.",
+  "record.approval.pending": "{decided} of {total} approvals decided · {pending} open",
+  "record.approval.verdict.requested_changes": "Changes requested",
+  "record.state.archived": "Archived",
+  "record.state.requested_changes": "Changes requested",
+  "record.state.submitted": "Submitted",
+  "record.print.footer.generated": "Generated on {date}",
+  "record.viewer.action.open": "Open",
+  "record.viewer.action.print": "Print"
+}

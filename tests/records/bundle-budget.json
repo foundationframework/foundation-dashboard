@@ -1,0 +1,29 @@
+{
+  "$comment": "Bundle budget of the record pages. The budget is the measured size plus 15 %; the measurement is taken with the esbuild metafile (see tests/records/bundle-measure.mjs). Re-baseline only with a reviewed commit.",
+  "tool": "esbuild metafile, esm/browser bundle, react and react-dom external",
+  "measuredAt": "2026-10-21",
+  "measured": {
+    "foundation-dashboard/records": {
+      "bytes": 159829,
+      "gzipBytes": 38095,
+      "inputs": 40
+    },
+    "foundation-ui/records": {
+      "bytes": 150840,
+      "gzipBytes": 35289,
+      "inputs": 31
+    }
+  },
+  "budgets": {
+    "foundation-dashboard/records": {
+      "bytes": 183697,
+      "gzipBytes": 43721,
+      "inputs": 40
+    },
+    "foundation-ui/records": {
+      "bytes": 173466,
+      "gzipBytes": 40583,
+      "inputs": 31
+    }
+  }
+}
